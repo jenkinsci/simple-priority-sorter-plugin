@@ -23,7 +23,7 @@ class BasicPrioritySorterTest {
 
     @Test
     @WithJenkins
-    public void shouldSortByPriority(JenkinsRule rule) throws Exception {
+    void shouldSortByPriority(JenkinsRule rule) throws Exception {
 
         Jenkins jenkins = rule.jenkins;
         jenkins.setNumExecutors(0); // Force queuing
